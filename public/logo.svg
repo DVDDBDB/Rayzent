@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 64" width="300" height="64" role="img" aria-label="RayzentLabs">
+  <defs>
+    <linearGradient id="lmGrad" x1="10" y1="54" x2="56" y2="8" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7C5CFF"/>
+      <stop offset="0.55" stop-color="#5B8BFF"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="lmRay" x1="36" y1="26" x2="58" y2="4" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="lmWord" x1="196" y1="44" x2="290" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7C5CFF"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <path d="M37 25 L53 9" stroke="url(#lmRay)" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+  <circle cx="56.5" cy="5.5" r="3.5" fill="#22D3EE"/>
+  <g stroke="url(#lmGrad)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M17 15 V 51"/>
+    <path d="M17 15 H 31 A 9 9 0 0 1 31 33 H 17"/>
+    <path d="M28 33 L 44 51"/>
+  </g>
+  <!-- Wordmark. Uses a font stack; embed or outline the text if you need pixel-identical rendering everywhere. -->
+  <text x="78" y="42" font-family="'Space Grotesk','Plus Jakarta Sans','Segoe UI',system-ui,sans-serif" font-size="30" font-weight="600" letter-spacing="-0.6" fill="#F4F6FF">Rayzent</text>
+  <text x="196" y="42" font-family="'Space Grotesk','Plus Jakarta Sans','Segoe UI',system-ui,sans-serif" font-size="30" font-weight="600" letter-spacing="-0.6" fill="url(#lmWord)">Labs</text>
+</svg>

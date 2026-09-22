@@ -1,35 +1,31 @@
+import Link from "next/link";
 import {
-  ArrowRight,
-  Bot,
-  Code2,
-  Layers3,
-  Smartphone,
-  Sparkles,
-  WandSparkles,
-  Workflow,
-  Check,
-  Cpu,
-  Gauge,
-  ShieldCheck,
+  ArrowRight, Check, Cpu, Gauge, ShieldCheck, Sparkles,
 } from "lucide-react";
-import Navbar from "@/components/Navbar";
 import SectionHeader from "@/components/SectionHeader";
-import { projects, services, stack } from "@/data/site";
-
-const icons = [Bot, Code2, Smartphone, Layers3, Workflow, WandSparkles];
+import Icon from "@/components/Icon";
+import Reveal from "@/components/Reveal";
+import CTA from "@/components/CTA";
+import ProjectRow from "@/components/ProjectRow";
+import { company, stats } from "@/data/company";
+import { services } from "@/data/services";
+import { projects } from "@/data/projects";
+import { processSteps, values } from "@/data/capabilities";
 
 export default function Home() {
-  return (
-    <main id="top">
-      <Navbar />
+  const featured = projects.slice(0, 2);
 
+  return (
+    <main>
+      {/* ---------------- hero ---------------- */}
       <section className="hero">
-        <div className="hero-grid-bg" />
+        <div className="hero-bg" aria-hidden="true" />
+        <div className="hero-grid" aria-hidden="true" />
         <div className="container hero-inner">
-          <div className="hero-copy">
+          <div>
             <div className="badge">
               <Sparkles size={14} />
-              AI-native digital product studio
+              {company.tagline}
             </div>
 
             <h1>
@@ -38,18 +34,18 @@ export default function Home() {
             </h1>
 
             <p className="hero-lead">
-              RayzentLabs creates AI-powered websites, applications,
-              automations and premium digital experiences designed around
-              real business outcomes.
+              RayzentLabs designs and engineers AI-powered websites, mobile applications,
+              automations and premium digital experiences — built around real business
+              outcomes, not demos.
             </p>
 
             <div className="hero-actions">
-              <a className="button" href="#work">
-                Explore our work <ArrowRight size={18} />
-              </a>
-              <a className="button ghost" href="#contact">
+              <Link className="button" href="/portfolio">
+                Explore our work <ArrowRight size={18} aria-hidden="true" />
+              </Link>
+              <Link className="button ghost" href="/contact">
                 Start a project
-              </a>
+              </Link>
             </div>
 
             <div className="trust-row">
@@ -60,19 +56,16 @@ export default function Home() {
           </div>
 
           <div className="hero-visual">
-            <div className="orb orb-one" />
-            <div className="orb orb-two" />
-            <div className="product-shell">
+            <div className="orb orb-one" aria-hidden="true" />
+            <div className="orb orb-two" aria-hidden="true" />
+            <div className="product-shell" aria-hidden="true">
               <div className="product-top">
                 <div className="dots"><i /><i /><i /></div>
-                <span>rayzentlabs.ai</span>
+                <span>{company.domain}</span>
               </div>
               <div className="product-body">
                 <div className="mini-sidebar">
-                  <span className="active" />
-                  <span />
-                  <span />
-                  <span />
+                  <span className="active" /><span /><span /><span />
                 </div>
                 <div className="dashboard">
                   <div className="dashboard-head">
@@ -85,24 +78,18 @@ export default function Home() {
 
                   <div className="metric-grid">
                     <div className="metric">
-                      <Cpu size={20} />
-                      <span>Automation</span>
-                      <strong>84%</strong>
+                      <Cpu size={18} /><span>Automation</span><strong>84%</strong>
                     </div>
                     <div className="metric">
-                      <Gauge size={20} />
-                      <span>Efficiency</span>
-                      <strong>+41%</strong>
+                      <Gauge size={18} /><span>Efficiency</span><strong>+41%</strong>
                     </div>
                     <div className="metric">
-                      <ShieldCheck size={20} />
-                      <span>Reliability</span>
-                      <strong>99.9%</strong>
+                      <ShieldCheck size={18} /><span>Uptime</span><strong>99.9%</strong>
                     </div>
                   </div>
 
                   <div className="ai-panel">
-                    <div className="ai-pulse"><Sparkles size={18}/></div>
+                    <div className="ai-pulse"><Sparkles size={17} /></div>
                     <div>
                       <small>AI copilot</small>
                       <p>Analyzing workflow and suggesting next actions…</p>
@@ -111,7 +98,7 @@ export default function Home() {
 
                   <div className="chart">
                     {[36, 48, 42, 62, 54, 76, 68, 87, 79, 94].map((v, i) => (
-                      <span key={i} style={{height: `${v}%`}} />
+                      <span key={i} style={{ height: `${v}%` }} />
                     ))}
                   </div>
                 </div>
@@ -121,6 +108,7 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ---------------- strip ---------------- */}
       <section className="logo-strip">
         <div className="container strip-inner">
           <span>AI PRODUCTS</span>
@@ -132,128 +120,128 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ---------------- services ---------------- */}
       <section className="section" id="services">
         <div className="container">
           <SectionHeader
             eyebrow="What we build"
             title="Technology with a clear business purpose."
-            text="We combine product thinking, design and engineering to build useful digital systems—not just attractive screens."
+            text="We combine product thinking, design and engineering to build useful digital systems — not just attractive screens."
           />
 
-          <div className="service-grid">
-            {services.map((service, index) => {
-              const Icon = icons[index];
-              return (
-                <article className="service-card" key={service.title}>
-                  <div className="icon-box"><Icon size={22} /></div>
+          <div className="card-grid">
+            {services.slice(0, 6).map((service, index) => (
+              <Reveal key={service.slug} delay={index * 60}>
+                <article className="card">
+                  <div className="icon-box"><Icon name={service.icon} /></div>
                   <h3>{service.title}</h3>
-                  <p>{service.description}</p>
+                  <p>{service.summary}</p>
                   <span className="card-index">0{index + 1}</span>
                 </article>
-              );
-            })}
+              </Reveal>
+            ))}
+          </div>
+
+          <p style={{ marginTop: 32 }}>
+            <Link className="text-link" href="/services">
+              See all services in detail <ArrowRight size={16} aria-hidden="true" />
+            </Link>
+          </p>
+        </div>
+      </section>
+
+      {/* ---------------- stats ---------------- */}
+      <section className="section-tight section-alt">
+        <div className="container">
+          <div className="stat-grid">
+            {stats.map((stat) => (
+              <div className="stat" key={stat.value}>
+                <strong className="gradient-text">{stat.value}</strong>
+                <span>{stat.label}</span>
+              </div>
+            ))}
           </div>
         </div>
       </section>
 
-      <section className="section dark-panel-section" id="work">
+      {/* ---------------- featured work ---------------- */}
+      <section className="section" id="work">
         <div className="container">
           <SectionHeader
             eyebrow="Selected work"
             title="Products designed to solve real problems."
-            text="A portfolio structure ready for your live projects, screenshots, demos, AI features, technologies and business outcomes."
+            text="Every case study covers the business purpose, the AI features shipped, the tools we used to build it and how the design decisions were made."
           />
 
-          <div className="projects">
-            {projects.map((project, index) => (
-              <article className="project-card" key={project.name}>
-                <div className={`project-preview preview-${index + 1}`}>
-                  <div className="preview-window">
-                    <div className="preview-bar"><i/><i/><i/></div>
-                    <div className="preview-content">
-                      <div className="preview-nav" />
-                      <div className="preview-main">
-                        <div className="preview-title" />
-                        <div className="preview-subtitle" />
-                        <div className="preview-cards">
-                          <span/><span/><span/>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="project-copy">
-                  <div className="project-number">0{index + 1}</div>
-                  <small>{project.type}</small>
-                  <h3>{project.name}</h3>
-                  <p>{project.description}</p>
-                  <div className="tags">
-                    {project.tags.map(tag => <span key={tag}>{tag}</span>)}
-                  </div>
-                </div>
-              </article>
+          <div className="project-list">
+            {featured.map((project) => (
+              <Reveal key={project.slug}>
+                <ProjectRow project={project} />
+              </Reveal>
             ))}
           </div>
+
+          <p style={{ marginTop: 40 }}>
+            <Link className="button ghost" href="/portfolio">
+              View the full portfolio <ArrowRight size={18} aria-hidden="true" />
+            </Link>
+          </p>
         </div>
       </section>
 
-      <section className="section" id="process">
+      {/* ---------------- process ---------------- */}
+      <section className="section section-alt" id="process">
         <div className="container">
           <SectionHeader
-            eyebrow="Our process"
+            eyebrow="How we work"
             title="From idea to launch, without unnecessary complexity."
+            text="Six stages, each ending in something you can see, use or measure."
           />
+
           <div className="process-grid">
-            {[
-              ["01", "Discover", "We understand the business, users, workflows, constraints and success metrics."],
-              ["02", "Design", "We shape information architecture, flows, wireframes and a premium interface system."],
-              ["03", "Build", "We engineer the product with scalable code, APIs, AI features and modern infrastructure."],
-              ["04", "Launch & improve", "We test, deploy, measure usage and iterate based on real-world feedback."]
-            ].map(([n,t,d]) => (
-              <article className="process-card" key={n}>
-                <span>{n}</span>
-                <h3>{t}</h3>
-                <p>{d}</p>
-              </article>
+            {processSteps.map((step, index) => (
+              <Reveal key={step.number} delay={index * 50}>
+                <article className="process-card">
+                  <span>{step.number}</span>
+                  <h3>{step.title}</h3>
+                  <p>{step.detail}</p>
+                  <div className="process-outputs">
+                    {step.outputs.map((o) => (
+                      <span key={o}>{o}</span>
+                    ))}
+                  </div>
+                </article>
+              </Reveal>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section stack-section" id="stack">
-        <div className="container stack-wrap">
-          <div>
-            <SectionHeader
-              eyebrow="Technology"
-              title="Modern tools. Chosen for the problem."
-              text="We use proven frameworks and AI platforms to move fast without compromising maintainability."
-            />
-          </div>
-          <div className="stack-cloud">
-            {stack.map(item => <span key={item}>{item}</span>)}
-          </div>
-        </div>
-      </section>
-
-      <section className="section principles">
-        <div className="container principles-grid">
+      {/* ---------------- why us ---------------- */}
+      <section className="section">
+        <div className="container split">
           <div>
             <div className="eyebrow">Why RayzentLabs</div>
             <h2>AI is not the product. The outcome is.</h2>
+            <p className="lead" style={{ marginTop: 16 }}>
+              We use AI heavily — in how we build and in what we ship. What we do not do is
+              use it as decoration. Every AI feature has to make the product measurably more
+              capable, or it does not go in.
+            </p>
+            <p style={{ marginTop: 28 }}>
+              <Link className="text-link" href="/ai-tools">
+                See the AI tools behind our work <ArrowRight size={16} aria-hidden="true" />
+              </Link>
+            </p>
           </div>
+
           <div className="principle-list">
-            {[
-              ["Business-first thinking", "Every feature should have a reason to exist."],
-              ["AI where it matters", "We use AI to improve capability, speed and user experience—not as decoration."],
-              ["Premium UX", "Clear hierarchy, strong typography and intuitive interaction come standard."],
-              ["Built to evolve", "Our systems are structured so new features and integrations can be added cleanly."]
-            ].map(([title, text]) => (
-              <div className="principle" key={title}>
-                <Check size={18}/>
+            {values.slice(0, 4).map((value) => (
+              <div className="principle" key={value.title}>
+                <Check size={18} aria-hidden="true" />
                 <div>
-                  <h3>{title}</h3>
-                  <p>{text}</p>
+                  <h3>{value.title}</h3>
+                  <p>{value.detail}</p>
                 </div>
               </div>
             ))}
@@ -261,35 +249,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="contact-section" id="contact">
-        <div className="container contact-box">
-          <div>
-            <div className="eyebrow light">Have an idea?</div>
-            <h2>Let’s turn it into something people want to use.</h2>
-            <p>
-              Tell us what you want to build. We can help with strategy,
-              interface design, development, AI integration and launch.
-            </p>
-          </div>
-          <div className="contact-actions">
-            <a className="button light-btn" href="mailto:hello@rayzentlabs.com">
-              hello@rayzentlabs.com <ArrowRight size={18}/>
-            </a>
-            <p>rayzentlabs.com</p>
-          </div>
-        </div>
-      </section>
-
-      <footer>
-        <div className="container footer-inner">
-          <a className="brand" href="#top">
-            <span className="brand-mark">R</span>
-            <span>Rayzent<span className="accent">Labs</span></span>
-          </a>
-          <p>AI · Web · Apps · Design · Automation</p>
-          <p>© {new Date().getFullYear()} RayzentLabs</p>
-        </div>
-      </footer>
+      <CTA />
     </main>
   );
 }

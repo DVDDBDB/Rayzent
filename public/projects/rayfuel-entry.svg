@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 900" width="520" height="900" role="img" aria-label="RayFuel shift entry">
+
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+<rect x="0" y="0" width="520" height="900" rx="44" fill="#05060B" />
+<rect x="14" y="14" width="492" height="872" rx="34" fill="#0A0B12" />
+<rect x="205" y="26" width="110" height="22" rx="11" fill="#0E1018" />
+<g transform="translate(14,66)">
+  <text x="28" y="46" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="22" font-weight="600" fill="#E6E9F5" text-anchor="start">Shift 2 · Nozzle 3</text>
+  <text x="28" y="74" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="13" font-weight="400" fill="#5A6076" text-anchor="start">Opening 1,42,880 L</text>
+  <rect x="28" y="100" width="436" height="190" rx="16" fill="#12141F" />
+  <rect x="28" y="100" width="436" height="190" rx="16" fill="none" stroke="#1E2130"/>
+  <text x="52" y="136" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="11" font-weight="600" fill="#5A6076" text-anchor="start">CLOSING READING</text>
+  <text x="52" y="200" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="52" font-weight="600" fill="#E6E9F5" text-anchor="start">1,43,412</text>
+  <rect x="52" y="228" width="180" height="8" rx="4" fill="url(#g)" />
+  <text x="52" y="264" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="13" font-weight="500" fill="#22D3EE" text-anchor="start">+532 L this shift</text>
+  <rect x="320" y="128" width="120" height="120" rx="14" fill="#0E111C" />
+  <rect x="320" y="128" width="120" height="120" rx="14" fill="none" stroke="#1E2130"/>
+  <rect x="348" y="160" width="64" height="44" rx="8" fill="url(#g)" />
+  <text x="380" y="232" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="11" font-weight="500" fill="#5A6076" text-anchor="middle">Scan meter</text>
+  <rect x="28" y="316" width="136" height="82" rx="14" fill="#12141F" />
+    <text x="96" y="368" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="26" font-weight="500" fill="#E6E9F5" text-anchor="middle">1</text><rect x="178" y="316" width="136" height="82" rx="14" fill="#12141F" />
+    <text x="246" y="368" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="26" font-weight="500" fill="#E6E9F5" text-anchor="middle">2</text><rect x="328" y="316" width="136" height="82" rx="14" fill="#12141F" />
+    <text x="396" y="368" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="26" font-weight="500" fill="#E6E9F5" text-anchor="middle">3</text><rect x="28" y="412" width="136" height="82" rx="14" fill="#12141F" />
+    <text x="96" y="464" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="26" font-weight="500" fill="#E6E9F5" text-anchor="middle">4</text><rect x="178" y="412" width="136" height="82" rx="14" fill="#12141F" />
+    <text x="246" y="464" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="26" font-weight="500" fill="#E6E9F5" text-anchor="middle">5</text><rect x="328" y="412" width="136" height="82" rx="14" fill="#12141F" />
+    <text x="396" y="464" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="26" font-weight="500" fill="#E6E9F5" text-anchor="middle">6</text><rect x="28" y="508" width="136" height="82" rx="14" fill="#12141F" />
+    <text x="96" y="560" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="26" font-weight="500" fill="#E6E9F5" text-anchor="middle">7</text><rect x="178" y="508" width="136" height="82" rx="14" fill="#12141F" />
+    <text x="246" y="560" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="26" font-weight="500" fill="#E6E9F5" text-anchor="middle">8</text><rect x="328" y="508" width="136" height="82" rx="14" fill="#12141F" />
+    <text x="396" y="560" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="26" font-weight="500" fill="#E6E9F5" text-anchor="middle">9</text><rect x="28" y="604" width="136" height="82" rx="14" fill="#12141F" />
+    <text x="96" y="656" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="26" font-weight="500" fill="#E6E9F5" text-anchor="middle">.</text><rect x="178" y="604" width="136" height="82" rx="14" fill="#12141F" />
+    <text x="246" y="656" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="26" font-weight="500" fill="#E6E9F5" text-anchor="middle">0</text><rect x="328" y="604" width="136" height="82" rx="14" fill="#12141F" />
+    <text x="396" y="656" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="26" font-weight="500" fill="#E6E9F5" text-anchor="middle">←</text>
+  <rect x="28" y="712" width="436" height="62" rx="16" fill="#22D3EE" />
+  <text x="246" y="751" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="16" font-weight="600" fill="#05161A" text-anchor="middle">Save reading</text>
+</g>
+<rect x="0.5" y="0.5" width="519" height="899" rx="44" fill="none" stroke="#1E2130"/>
+</svg>

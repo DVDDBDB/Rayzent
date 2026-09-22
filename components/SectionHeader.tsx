@@ -2,16 +2,18 @@ export default function SectionHeader({
   eyebrow,
   title,
   text,
+  center = false,
 }: {
-  eyebrow: string;
+  eyebrow?: string;
   title: string;
   text?: string;
+  center?: boolean;
 }) {
   return (
-    <div className="section-head">
-      <div className="eyebrow">{eyebrow}</div>
+    <header className={center ? "section-header center" : "section-header"}>
+      {eyebrow ? <div className="eyebrow">{eyebrow}</div> : null}
       <h2>{title}</h2>
-      {text && <p>{text}</p>}
-    </div>
+      {text ? <p className="lead">{text}</p> : null}
+    </header>
   );
 }

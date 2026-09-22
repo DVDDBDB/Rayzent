@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-label="eventra.app — discover">
+
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7C5CFF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#7C5CFF" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7C5CFF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+<rect x="0" y="0" width="1200" height="760" rx="14" fill="#0A0B12" />
+<rect x="0" y="0" width="1200" height="44" rx="14" fill="#0E1018" />
+<rect x="0" y="30" width="1200" height="14" rx="0" fill="#0E1018" />
+<circle cx="26" cy="22" r="5" fill="#2A2E3F"/><circle cx="44" cy="22" r="5" fill="#2A2E3F"/><circle cx="62" cy="22" r="5" fill="#2A2E3F"/>
+<rect x="92" y="12" width="300" height="20" rx="10" fill="#161926" />
+<text x="106" y="27" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="12" font-weight="500" fill="#5A6076" text-anchor="start">eventra.app — discover</text>
+<g transform="translate(0,44)">
+  <rect x="0" y="0" width="1200" height="300" rx="0" fill="url(#glow)" />
+  <text x="60" y="96" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="40" font-weight="600" fill="#E6E9F5" text-anchor="start">Find what&#39;s happening near you</text>
+  <text x="60" y="134" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="16" font-weight="400" fill="#5A6076" text-anchor="start">Live music, workshops and meetups — booked in under a minute.</text>
+  <rect x="60" y="164" width="520" height="48" rx="24" fill="#12141F" />
+  <rect x="60" y="164" width="520" height="48" rx="24" fill="none" stroke="#1E2130"/>
+  <text x="90" y="194" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="400" fill="#7B83A0" text-anchor="start">music this weekend under 500</text>
+  <rect x="500" y="172" width="72" height="32" rx="16" fill="#7C5CFF" />
+  <rect x="620" y="168" width="84" height="40" rx="20" fill="#1B1930" /><rect x="716" y="168" width="84" height="40" rx="20" fill="#12141F" /><rect x="812" y="168" width="84" height="40" rx="20" fill="#12141F" /><rect x="908" y="168" width="84" height="40" rx="20" fill="#12141F" />
+  
+  <rect x="60" y="250" width="276" height="250" rx="14" fill="#12141F" />
+  <rect x="60" y="250" width="276" height="250" rx="14" fill="none" stroke="#1E2130"/>
+  <rect x="60" y="250" width="276" height="130" rx="14" fill="url(#g)" />
+  <rect x="60" y="366" width="276" height="14" rx="0" fill="#12141F" />
+  <rect x="78" y="404" width="160" height="12" rx="6" fill="#3A4157" />
+  <rect x="78" y="430" width="110" height="9" rx="5" fill="#262B3C" />
+  <rect x="78" y="458" width="78" height="24" rx="12" fill="#1A1E2C" />
+  <text x="318" y="474" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="12" font-weight="500" fill="#5A6076" text-anchor="end"></text>
+  <rect x="250" y="458" width="68" height="24" rx="12" fill="#7C5CFF" />
+
+  <rect x="360" y="250" width="276" height="250" rx="14" fill="#12141F" />
+  <rect x="360" y="250" width="276" height="250" rx="14" fill="none" stroke="#1E2130"/>
+  <rect x="360" y="250" width="276" height="130" rx="14" fill="url(#g)" />
+  <rect x="360" y="366" width="276" height="14" rx="0" fill="#12141F" />
+  <rect x="378" y="404" width="160" height="12" rx="6" fill="#3A4157" />
+  <rect x="378" y="430" width="110" height="9" rx="5" fill="#262B3C" />
+  <rect x="378" y="458" width="78" height="24" rx="12" fill="#1A1E2C" />
+  <text x="618" y="474" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="12" font-weight="500" fill="#5A6076" text-anchor="end"></text>
+  <rect x="550" y="458" width="68" height="24" rx="12" fill="#7C5CFF" />
+
+  <rect x="660" y="250" width="276" height="250" rx="14" fill="#12141F" />
+  <rect x="660" y="250" width="276" height="250" rx="14" fill="none" stroke="#1E2130"/>
+  <rect x="660" y="250" width="276" height="130" rx="14" fill="url(#g)" />
+  <rect x="660" y="366" width="276" height="14" rx="0" fill="#12141F" />
+  <rect x="678" y="404" width="160" height="12" rx="6" fill="#3A4157" />
+  <rect x="678" y="430" width="110" height="9" rx="5" fill="#262B3C" />
+  <rect x="678" y="458" width="78" height="24" rx="12" fill="#1A1E2C" />
+  <text x="918" y="474" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="12" font-weight="500" fill="#5A6076" text-anchor="end"></text>
+  <rect x="850" y="458" width="68" height="24" rx="12" fill="#7C5CFF" />
+
+  
+  <rect x="60" y="530" width="276" height="250" rx="14" fill="#12141F" />
+  <rect x="60" y="530" width="276" height="250" rx="14" fill="none" stroke="#1E2130"/>
+  <rect x="60" y="530" width="276" height="130" rx="14" fill="url(#g)" />
+  <rect x="60" y="646" width="276" height="14" rx="0" fill="#12141F" />
+  <rect x="78" y="684" width="160" height="12" rx="6" fill="#3A4157" />
+  <rect x="78" y="710" width="110" height="9" rx="5" fill="#262B3C" />
+  <rect x="78" y="738" width="78" height="24" rx="12" fill="#1A1E2C" />
+  <text x="318" y="754" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="12" font-weight="500" fill="#5A6076" text-anchor="end"></text>
+  <rect x="250" y="738" width="68" height="24" rx="12" fill="#7C5CFF" />
+
+  <rect x="360" y="530" width="276" height="250" rx="14" fill="#12141F" />
+  <rect x="360" y="530" width="276" height="250" rx="14" fill="none" stroke="#1E2130"/>
+  <rect x="360" y="530" width="276" height="130" rx="14" fill="url(#g)" />
+  <rect x="360" y="646" width="276" height="14" rx="0" fill="#12141F" />
+  <rect x="378" y="684" width="160" height="12" rx="6" fill="#3A4157" />
+  <rect x="378" y="710" width="110" height="9" rx="5" fill="#262B3C" />
+  <rect x="378" y="738" width="78" height="24" rx="12" fill="#1A1E2C" />
+  <text x="618" y="754" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="12" font-weight="500" fill="#5A6076" text-anchor="end"></text>
+  <rect x="550" y="738" width="68" height="24" rx="12" fill="#7C5CFF" />
+
+  <rect x="660" y="530" width="276" height="250" rx="14" fill="#12141F" />
+  <rect x="660" y="530" width="276" height="250" rx="14" fill="none" stroke="#1E2130"/>
+  <rect x="660" y="530" width="276" height="130" rx="14" fill="url(#g)" />
+  <rect x="660" y="646" width="276" height="14" rx="0" fill="#12141F" />
+  <rect x="678" y="684" width="160" height="12" rx="6" fill="#3A4157" />
+  <rect x="678" y="710" width="110" height="9" rx="5" fill="#262B3C" />
+  <rect x="678" y="738" width="78" height="24" rx="12" fill="#1A1E2C" />
+  <text x="918" y="754" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="12" font-weight="500" fill="#5A6076" text-anchor="end"></text>
+  <rect x="850" y="738" width="68" height="24" rx="12" fill="#7C5CFF" />
+
+</g>
+<rect x="0.5" y="0.5" width="1199" height="759" rx="14" fill="none" stroke="#1E2130"/>
+</svg>

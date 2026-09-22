@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-label="inventory — stock">
+
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F59E0B" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#F59E0B" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F59E0B" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+<rect x="0" y="0" width="1200" height="760" rx="14" fill="#0A0B12" />
+<rect x="0" y="0" width="1200" height="44" rx="14" fill="#0E1018" />
+<rect x="0" y="30" width="1200" height="14" rx="0" fill="#0E1018" />
+<circle cx="26" cy="22" r="5" fill="#2A2E3F"/><circle cx="44" cy="22" r="5" fill="#2A2E3F"/><circle cx="62" cy="22" r="5" fill="#2A2E3F"/>
+<rect x="92" y="12" width="300" height="20" rx="10" fill="#161926" />
+<text x="106" y="27" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="12" font-weight="500" fill="#5A6076" text-anchor="start">inventory — stock</text>
+<g transform="translate(0,44)">
+  
+  <rect x="0" y="0" width="220" height="716" rx="0" fill="#0C0E16" />
+  <line x1="220" y1="0" x2="220" y2="716" stroke="#1E2130"/>
+  <rect x="24" y="28" width="26" height="26" rx="8" fill="url(#g)" />
+  <rect x="60" y="36" width="90" height="10" rx="5" fill="#2B3042" />
+  
+    <rect x="16" y="96" width="188" height="34" rx="8" fill="transparent" />
+    <rect x="32" y="108" width="12" height="12" rx="3" fill="#2B3042" />
+    <rect x="56" y="110" width="70" height="8" rx="4" fill="#2B3042" />
+    <rect x="16" y="140" width="188" height="34" rx="8" fill="#161A28" />
+    <rect x="32" y="152" width="12" height="12" rx="3" fill="#F59E0B" />
+    <rect x="56" y="154" width="99" height="8" rx="4" fill="#8F97AE" />
+    <rect x="16" y="184" width="188" height="34" rx="8" fill="transparent" />
+    <rect x="32" y="196" width="12" height="12" rx="3" fill="#2B3042" />
+    <rect x="56" y="198" width="128" height="8" rx="4" fill="#2B3042" />
+    <rect x="16" y="228" width="188" height="34" rx="8" fill="transparent" />
+    <rect x="32" y="240" width="12" height="12" rx="3" fill="#2B3042" />
+    <rect x="56" y="242" width="97" height="8" rx="4" fill="#2B3042" />
+    <rect x="16" y="272" width="188" height="34" rx="8" fill="transparent" />
+    <rect x="32" y="284" width="12" height="12" rx="3" fill="#2B3042" />
+    <rect x="56" y="286" width="126" height="8" rx="4" fill="#2B3042" />
+    <rect x="16" y="316" width="188" height="34" rx="8" fill="transparent" />
+    <rect x="32" y="328" width="12" height="12" rx="3" fill="#2B3042" />
+    <rect x="56" y="330" width="95" height="8" rx="4" fill="#2B3042" />
+  <g transform="translate(220,0)">
+    <text x="40" y="50" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="22" font-weight="600" fill="#E6E9F5" text-anchor="start">All stock</text>
+    <rect x="40" y="74" width="106" height="32" rx="16" fill="#2A1E08" />
+      <rect x="58" y="86" width="52" height="8" rx="4" fill="#F59E0B" /><rect x="158" y="74" width="106" height="32" rx="16" fill="#12141F" />
+      <rect x="176" y="86" width="65" height="8" rx="4" fill="#2B3042" /><rect x="276" y="74" width="106" height="32" rx="16" fill="#12141F" />
+      <rect x="294" y="86" width="78" height="8" rx="4" fill="#2B3042" /><rect x="394" y="74" width="106" height="32" rx="16" fill="#12141F" />
+      <rect x="412" y="86" width="61" height="8" rx="4" fill="#2B3042" />
+    <rect x="760" y="74" width="180" height="32" rx="16" fill="#12141F" />
+    <rect x="40" y="124" width="900" height="40" rx="8" fill="#0E111C" />
+    <text x="64" y="150" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="11" font-weight="600" fill="#5A6076" text-anchor="start">SKU</text><text x="210" y="150" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="11" font-weight="600" fill="#5A6076" text-anchor="start">Item</text><text x="356" y="150" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="11" font-weight="600" fill="#5A6076" text-anchor="start">Location</text><text x="502" y="150" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="11" font-weight="600" fill="#5A6076" text-anchor="start">On hand</text><text x="648" y="150" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="11" font-weight="600" fill="#5A6076" text-anchor="start">Reorder</text><text x="794" y="150" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="11" font-weight="600" fill="#5A6076" text-anchor="start">Status</text>
+    
+    <rect x="40" y="174" width="900" height="40" rx="8" fill="#0E111C" />
+    <rect x="54" y="189" width="10" height="10" rx="3" fill="#F59E0B" />
+    <rect x="78" y="190" width="150" height="8" rx="4" fill="#2B3042" />
+    <rect x="710" y="190" width="70" height="8" rx="4" fill="#22263A" />
+    <rect x="800" y="186" width="64" height="16" rx="8" fill="url(#g)" />
+  
+    <rect x="40" y="220" width="900" height="40" rx="8" fill="#101320" />
+    <rect x="54" y="235" width="10" height="10" rx="3" fill="#2B3042" />
+    <rect x="78" y="236" width="187" height="8" rx="4" fill="#2B3042" />
+    <rect x="710" y="236" width="70" height="8" rx="4" fill="#22263A" />
+    <rect x="800" y="232" width="64" height="16" rx="8" fill="#1A1E2C" />
+  
+    <rect x="40" y="266" width="900" height="40" rx="8" fill="#0E111C" />
+    <rect x="54" y="281" width="10" height="10" rx="3" fill="#2B3042" />
+    <rect x="78" y="282" width="224" height="8" rx="4" fill="#2B3042" />
+    <rect x="710" y="282" width="70" height="8" rx="4" fill="#22263A" />
+    <rect x="800" y="278" width="64" height="16" rx="8" fill="#1A1E2C" />
+  
+    <rect x="40" y="312" width="900" height="40" rx="8" fill="#101320" />
+    <rect x="54" y="327" width="10" height="10" rx="3" fill="#F59E0B" />
+    <rect x="78" y="328" width="171" height="8" rx="4" fill="#2B3042" />
+    <rect x="710" y="328" width="70" height="8" rx="4" fill="#22263A" />
+    <rect x="800" y="324" width="64" height="16" rx="8" fill="url(#g)" />
+  
+    <rect x="40" y="358" width="900" height="40" rx="8" fill="#0E111C" />
+    <rect x="54" y="373" width="10" height="10" rx="3" fill="#2B3042" />
+    <rect x="78" y="374" width="208" height="8" rx="4" fill="#2B3042" />
+    <rect x="710" y="374" width="70" height="8" rx="4" fill="#22263A" />
+    <rect x="800" y="370" width="64" height="16" rx="8" fill="#1A1E2C" />
+  
+    <rect x="40" y="404" width="900" height="40" rx="8" fill="#101320" />
+    <rect x="54" y="419" width="10" height="10" rx="3" fill="#2B3042" />
+    <rect x="78" y="420" width="155" height="8" rx="4" fill="#2B3042" />
+    <rect x="710" y="420" width="70" height="8" rx="4" fill="#22263A" />
+    <rect x="800" y="416" width="64" height="16" rx="8" fill="#1A1E2C" />
+  
+    <rect x="40" y="450" width="900" height="40" rx="8" fill="#0E111C" />
+    <rect x="54" y="465" width="10" height="10" rx="3" fill="#F59E0B" />
+    <rect x="78" y="466" width="192" height="8" rx="4" fill="#2B3042" />
+    <rect x="710" y="466" width="70" height="8" rx="4" fill="#22263A" />
+    <rect x="800" y="462" width="64" height="16" rx="8" fill="url(#g)" />
+  
+    <rect x="40" y="496" width="900" height="40" rx="8" fill="#101320" />
+    <rect x="54" y="511" width="10" height="10" rx="3" fill="#2B3042" />
+    <rect x="78" y="512" width="229" height="8" rx="4" fill="#2B3042" />
+    <rect x="710" y="512" width="70" height="8" rx="4" fill="#22263A" />
+    <rect x="800" y="508" width="64" height="16" rx="8" fill="#1A1E2C" />
+  
+    <rect x="40" y="542" width="900" height="40" rx="8" fill="#0E111C" />
+    <rect x="54" y="557" width="10" height="10" rx="3" fill="#2B3042" />
+    <rect x="78" y="558" width="176" height="8" rx="4" fill="#2B3042" />
+    <rect x="710" y="558" width="70" height="8" rx="4" fill="#22263A" />
+    <rect x="800" y="554" width="64" height="16" rx="8" fill="#1A1E2C" />
+  
+    <rect x="40" y="588" width="900" height="40" rx="8" fill="#101320" />
+    <rect x="54" y="603" width="10" height="10" rx="3" fill="#F59E0B" />
+    <rect x="78" y="604" width="213" height="8" rx="4" fill="#2B3042" />
+    <rect x="710" y="604" width="70" height="8" rx="4" fill="#22263A" />
+    <rect x="800" y="600" width="64" height="16" rx="8" fill="url(#g)" />
+  
+    <rect x="40" y="634" width="900" height="40" rx="8" fill="#0E111C" />
+    <rect x="54" y="649" width="10" height="10" rx="3" fill="#2B3042" />
+    <rect x="78" y="650" width="160" height="8" rx="4" fill="#2B3042" />
+    <rect x="710" y="650" width="70" height="8" rx="4" fill="#22263A" />
+    <rect x="800" y="646" width="64" height="16" rx="8" fill="#1A1E2C" />
+  
+  </g>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="759" rx="14" fill="none" stroke="#1E2130"/>
+</svg>
