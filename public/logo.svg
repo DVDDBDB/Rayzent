@@ -21,7 +21,8 @@
     <path d="M17 15 H 31 A 9 9 0 0 1 31 33 H 17"/>
     <path d="M28 33 L 44 51"/>
   </g>
-  <!-- Wordmark. Uses a font stack; embed or outline the text if you need pixel-identical rendering everywhere. -->
-  <text x="78" y="42" font-family="'Space Grotesk','Plus Jakarta Sans','Segoe UI',system-ui,sans-serif" font-size="30" font-weight="600" letter-spacing="-0.6" fill="#F4F6FF">Rayzent</text>
-  <text x="196" y="42" font-family="'Space Grotesk','Plus Jakarta Sans','Segoe UI',system-ui,sans-serif" font-size="30" font-weight="600" letter-spacing="-0.6" fill="url(#lmWord)">Labs</text>
+  <!-- Wordmark. One text element with tspans, so "Labs" always follows "Rayzent"
+       regardless of which font actually resolves. Outline the text if you need
+       pixel-identical rendering in tools without the font installed. -->
+  <text x="78" y="42" font-family="'Space Grotesk','Plus Jakarta Sans','Segoe UI',system-ui,sans-serif" font-size="30" font-weight="600" letter-spacing="-0.6" fill="#F4F6FF">Rayzent<tspan fill="url(#lmWord)">Labs</tspan></text>
 </svg>
